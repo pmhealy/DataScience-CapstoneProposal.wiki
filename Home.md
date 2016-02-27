@@ -27,31 +27,28 @@ The first step in this project shall be to split the data into two cohorts, the 
 	<th>Name</th>
 	<th>Default Task</th>
 	<th>Missing Data</th>		
-	<th># Attributes</th>
-<th># Attributes</th>
+	<th># Instances</th>
+        <th># Attributes</th>
 </tr>
 <tr>
-	<td>1</td>
-	<td>Eve</td>
-	<td>Jackson</td>		
-	<td>94</td>
+	<td>Credit Approval</td>
+	<td>Classification</td>
+	<td>Yes</td>		
+	<td>690</td>
+        <td>15</td>
 </tr>
 <tr>
-	<td>2</td>
-	<td>John</td>
-	<td>Doe</td>		
-	<td>80</td>
+	<td>Census Income</td>
+	<td>Classification</td>
+	<td>Yes</td>		
+	<td>48,842</td>
+        <td>14</td>
 </tr>
 <tr>
-	<td>3</td>
-	<td>Adam</td>
-	<td>Johnson</td>		
-	<td>67</td>
-</tr>
-<tr>
-	<td>4</td>
-	<td>Jill</td>
-	<td>Smith</td>		
-	<td>50</td>
+	<td>Bank Marketing</td>
+	<td>Classification</td>
+	<td>No</td>		
+	<td>45,211</td>
+        <td>17</td>
 </tr>
 </table>
