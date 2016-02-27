@@ -24,10 +24,11 @@ The first step in this project shall be to split the data into two cohorts, the 
 
 <table class="w3-table-all" style="width:100%">
 <tr>
-	<th>Number</th>
-	<th>First Name</th>
-	<th>Last Name</th>		
-	<th>Points</th>
+	<th>Name</th>
+	<th>Default Task</th>
+	<th>Missing Data</th>		
+	<th># Attributes</th>
+<th># Attributes</th>
 </tr>
 <tr>
 	<td>1</td>
