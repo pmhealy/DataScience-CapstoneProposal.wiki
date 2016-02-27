@@ -21,37 +21,36 @@ Bank Marketing	Classification	No	45,211	17
 
 The first step in this project shall be to split the data into two cohorts, the data from which we shall use to build our classification model (Training Data) and the remaining data which shall be used to test the discriminatory ability of our model (Test Data). These will be apportioned 70% and 30% respectively.
 
-<table>
-  <tbody>
-    <tr>
-      <th>Tables</th>
-      <th align="center">Are</th>
-      <th align="right">Cool</th>
-    </tr>
-    <tr>
-      <td>col 3 is</td>
-      <td align="center">right-aligned</td>
-      <td align="right">$1600</td>
-    </tr>
-    <tr>
-      <td>col 2 is</td>
-      <td align="center">centered</td>
-      <td align="right">$12</td>
-    </tr>
-    <tr>
-      <td>zebra stripes</td>
-      <td align="center">are neat</td>
-      <td align="right">$1</td>
-    </tr>
-    <tr>
-      <td>
-        <ul>
-          <li>item1</li>
-          <li>item2</li>
-        </ul>
-      </td>
-      <td align="center">See the list</td>
-      <td align="right">from the first column</td>
-    </tr>
-  </tbody>
+
+<table class="w3-table-all" style="width:100%">
+<tr>
+	<th>Number</th>
+	<th>First Name</th>
+	<th>Last Name</th>		
+	<th>Points</th>
+</tr>
+<tr>
+	<td>1</td>
+	<td>Eve</td>
+	<td>Jackson</td>		
+	<td>94</td>
+</tr>
+<tr>
+	<td>2</td>
+	<td>John</td>
+	<td>Doe</td>		
+	<td>80</td>
+</tr>
+<tr>
+	<td>3</td>
+	<td>Adam</td>
+	<td>Johnson</td>		
+	<td>67</td>
+</tr>
+<tr>
+	<td>4</td>
+	<td>Jill</td>
+	<td>Smith</td>		
+	<td>50</td>
+</tr>
 </table>
