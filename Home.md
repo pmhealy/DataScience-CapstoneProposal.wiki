@@ -1,6 +1,6 @@
 **Capstone Project Proposal**
 
-For this project, a classification type objective was decided upon. Three datasets suitable for this task are tabulated in Table 1 below, and a short description of each and the objective will be given in the following section.  
+For this project, in discussion with my mentor, a classification-based objective was decided upon. Three datasets suitable for such a task are tabulated in Table 1 below, along with a short description of each dataset and their objectives as follows:
 
 **Topic 1 - Credit Approval:**   
 This dataset is comprised of credit card application data. The object is to predict whether an applicant is successful or not.  
@@ -48,6 +48,6 @@ This dataset is comprised of data collected during a marketing campaign by a Por
 
 Note: All datasets were sourced from the UCI repository: https://archive.ics.uci.edu/ml/datasets.html.  
 
-The first step in this project shall be to split the data into two cohorts, the data from which we shall use to build our classification model (Training Data) and the remaining data which shall be used to test the discriminatory ability of our model (Test Data). These will be apportioned 70% and 30% respectively.
+Once the data-wrangling is complete, the first step in the model-specific aspect of this project shall be to split the data into two cohorts, the data from which we shall use to build our classification model (Training Data) and the remaining data which shall be used to test the discriminatory ability of our model (Test Data). These will be apportioned 70% and 30% respectively.
 
 
