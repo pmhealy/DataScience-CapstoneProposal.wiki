@@ -43,7 +43,7 @@ Topic 3 – Bank Marketing:	This dataset is comprised of data collected during a
 
 **Table 1:	Dataset Characteristics**
 
-Note: All datasets were sourced from the UCI depository: https://archive.ics.uci.edu/ml/datasets.html.  
+Note: All datasets were sourced from the UCI repository: https://archive.ics.uci.edu/ml/datasets.html.  
 
 The first step in this project shall be to split the data into two cohorts, the data from which we shall use to build our classification model (Training Data) and the remaining data which shall be used to test the discriminatory ability of our model (Test Data). These will be apportioned 70% and 30% respectively.
 
