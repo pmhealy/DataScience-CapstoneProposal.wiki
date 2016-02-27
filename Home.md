@@ -2,11 +2,14 @@
 
 For this project, a classification type objective was decided upon. Three datasets suitable for this task are tabulated in Table 1 below, and a short description of each and the objective will be given in the following section.  
 
-Topic 1 - Credit Approval:	This dataset is comprised of credit card application data. The object is to predict whether an applicant is successful or not.  
+**Topic 1 - Credit Approval: ** 
+This dataset is comprised of credit card application data. The object is to predict whether an applicant is successful or not.  
 
-Topic 2 - Census Data:	The objective is to predict whether income exceeds $50,000 per annum based on census data.  
+**Topic 2 - Census Data:**  
+The objective is to predict whether income exceeds $50,000 per annum based on census data.  
 
-Topic 3 – Bank Marketing:	This dataset is comprised of data collected during a marketing campaign by a Portuguese Bank. The objective is to predict if the client will subscribe to a term deposit.  
+**Topic 3 – Bank Marketing: ** 
+This dataset is comprised of data collected during a marketing campaign by a Portuguese Bank. The objective is to predict if the client will subscribe to a term deposit.  
 
 
 <table class="w3-table-all" style="width:100%">
