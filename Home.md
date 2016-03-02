@@ -1,6 +1,6 @@
 **Capstone Project Proposal**
 
-For this project, in discussion with my mentor, a classification-based objective was decided upon. Three datasets suitable for such a task are tabulated in Table 1 below, along with a short description of each dataset and their objectives as follows:
+For this project, in discussion with my mentor, a classification-based objective was decided upon. Three datasets suitable for such a task and their respective objectives are described below, followed by a table providing an overview of these datasets.
 
 **Topic 1 - Credit Approval:**   
 This dataset is comprised of credit card application data. The object is to predict whether an applicant is successful or not.  
